@@ -1,0 +1,20 @@
+# This repo should contain ONLY README.md (and assets it references).
+# Everything else is ignored as a safety net so no source code,
+# secrets, or stray files can ever be accidentally committed/published.
+
+# Ignore everything by default...
+*
+
+# ...then explicitly allow only what belongs in a public portfolio repo.
+!README.md
+!.gitignore
+!assets/
+!assets/**
+
+# Never commit these, even if force-added
+.env
+.env.*
+*.key
+*.pem
+.DS_Store
+docs/security/
