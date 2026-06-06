@@ -144,6 +144,11 @@ names aligned — turning a raw fuzzy-match record into something an analyst can
 triage in seconds. Summaries are **cached per result**, so the model is called
 once and never re-run for the same hit (cost and latency stay bounded).
 
+*Claude's summary on a confirmed sanctions hit — generated live, with the model
+(`claude-haiku-4-5`) and the matched entities shown beneath it:*
+
+![Argus — AI screening summary](assets/argus-ai-summary.png)
+
 ### Aegis — AI rule authoring (LLM)
 
 A compliance manager can describe a detection rule in plain English — *"flag a
@@ -152,6 +157,12 @@ change"* — and **Claude returns a fully-structured rule that matches the engin
 schema exactly**, using tool-use / structured output so the result is always
 valid and ready to preview, back-test, and activate. It turns rule-writing from
 an engineering task into a compliance-team task.
+
+*A rule described in one plain-English sentence (top), and the structured rule
+Claude generated from it — name, category, conditions, and score weight, ready
+to review and save:*
+
+![Aegis — AI rule authoring from plain English](assets/aegis-ai-rule-authoring.png)
 
 > **Gylde, the platform layer, intentionally has no AI.** It handles identity,
 > access, and tenancy — where deterministic, auditable logic is the right tool,
